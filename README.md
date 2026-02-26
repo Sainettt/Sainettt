@@ -1,12 +1,12 @@
-# Hi there! 👋 I'm a Mobile & Backend Developer
+# Hi there! I'm a Mobile & Backend Developer
 
 My primary focus is building cross-platform mobile applications using **React Native and TypeScript**. Beyond the frontend, I have strong experience building microservices with **Node.js** and a solid background in **DevOps and System Administration**. I thrive in collaborative environments and love working in teams to deliver complex, high-quality products.
 
 ### 💻 What I do & What I'm proud of:
 
 #### 📱 Mobile Development (React Native / TS, Expo, RN CLI)
-* **AuraLife (Team Project):** Worked closely within a team to develop a mobile aggregator app designed to centralize workflows. The app serves as a unified hub for tasks, plans, and meetings (featuring integrations with Google Calendar, Google Meet, and other task-management tools).
-* **Crypto Simulator (Personal Project):** Developed an application for safely practicing cryptocurrency investments. It functions as a demo account, allowing users to test trading strategies and track the crypto market without any real financial risk.
+* **AuraLife (Team Project):** Worked closely within a team to develop a web/mobile aggregator app designed to centralize workflows. The app serves as a unified hub for tasks, plans, and meetings (featuring integrations with Google Calendar, Google Meet, and other task-management tools).
+* **Sim Trader (Personal Project):** Developed an application for safely practicing cryptocurrency investments. It functions as a demo account, allowing users to test trading strategies and track the crypto market without any real financial risk.
 
 #### ⚙️ Backend Development (Node.js)
 * Designing and developing backend servers of varying complexity.
@@ -24,4 +24,4 @@ My primary focus is building cross-platform mobile applications using **React Na
 * **DevOps / Infra:** Network Security, Automation Scripts, Infrastructure & Device Management
 
 ---
-📫 **How to reach me:** [Add your Telegram, LinkedIn, or Email link here]
+📫 **How to reach me:** [Gmail](mailto:danyilfiut@gmail.com) | [LinkedIn](https://www.linkedin.com/in/danyil-fiut-9100442a8)| [Telegram](https://t.me/@sainet_qq)
